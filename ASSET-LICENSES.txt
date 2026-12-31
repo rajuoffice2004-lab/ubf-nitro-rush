@@ -1,0 +1,4 @@
+Sports car geometry, base textures: Mint Orange Sports Car, CC0 1.0 Universal. Source: https://mint.gg/free-3d-models/orange-sports-car
+Paint variants, sky, terrain and road textures and sprite renders: new adaptations for Apex Coast.
+Three.js: MIT, see THREE-LICENSE.txt.
+Original palm and pine geometry and sprite renders: procedurally created for Apex Coast Horizon Edition.
